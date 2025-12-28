@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fechamento de rota</title>
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/25/25694.png">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded" rel="stylesheet" />
+</head>
+
+<body class="app-bg" data-page="rota-finalizar">
+
+    <header class="topbar glass">
+        <span>Fechamento de rota</span>
+        <a href="dashboard.html" class="topbar-icon">
+            <span class="material-symbols-rounded">analytics</span>
+        </a>
+    </header>
+
+    <main class="shell">
+
+        <section class="glass form-card">
+            <h2>Selecionar rota aberta</h2>
+
+            <label>Rota / Romaneio</label>
+            <select id="rotaAberta">
+                <!-- JS carrega rotas status=aberta -->
+            </select>
+
+            <h2>Ocorrências na rota</h2>
+
+            <label>Usar ocorrência já registrada</label>
+            <select id="ocorrenciaExistente">
+                <option value="">Selecionar ocorrência</option>
+            </select>
+
+            <label>Ocorrências / observações</label>
+            <textarea id="ocorrenciasRota" placeholder="Resumo de problemas, devoluções..."></textarea>
+            <label>
+                <input type="checkbox" id="salvarOcorrenciaFechamento" checked>
+                Salvar ocorrência no banco
+            </label>
+
+            <label>Pacotes recusados / devolvidos</label>
+            <textarea id="pacotesRecusados" placeholder="ex: ordem 61, 2 pacotes recusados..."></textarea>
+
+            <label>Qtd. pacotes recusados</label>
+            <input type="number" id="pacotesRecusadosQtd" min="0" step="1" placeholder="0">
+
+            <label>Insucessos</label>
+            <textarea id="insucessos" placeholder="ex: endereço fechado, cliente ausente..."></textarea>
+
+            <label>Qtd. pacotes em insucesso</label>
+            <input type="number" id="pacotesInsucessoQtd" min="0" step="1" placeholder="0">
+
+            <label>Ordens e IDs dos pacotes</label>
+            <textarea id="ordens" placeholder="Uma por linha: Nº ORDEM - ID PACOTE"></textarea>
+
+            <label class="label">Foto do fechamento</label>
+            <input type="file" id="fotoFechamento" accept="image/*,application/pdf" capture="environment">
+
+            <button id="btnFecharRota" class="btn-primary full">
+                Finalizar rota e gerar PDF
+            </button>
+        </section>
+
+    </main>
+
+    <nav class="bottom-nav glass">
+        <a href="index.html">
+            <span class="material-symbols-rounded">add_circle</span>
+        </a>
+        <a href="finalizar-rota.html" class="active">
+            <span class="material-symbols-rounded">check_circle</span>
+        </a>
+        <a href="mensagens.html">
+            <span class="material-symbols-rounded">chat</span>
+        </a>
+        <a href="pnr.html">
+            <span class="material-symbols-rounded">mail</span>
+        </a>
+        <a href="ocorrencias.html">
+            <span class="material-symbols-rounded">warning</span>
+        </a>
+        <a href="dashboard.html">
+            <span class="material-symbols-rounded">analytics</span>
+        </a>
+    </nav>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script type="module" src="script.js"></script>
+
+</body>
+
+</html>

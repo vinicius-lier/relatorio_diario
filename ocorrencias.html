@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ocorrências</title>
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/25/25694.png">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded" rel="stylesheet" />
+</head>
+
+<body class="app-bg" data-page="ocorrencias">
+
+    <header class="topbar glass">
+        <span>Ocorrências</span>
+        <a href="dashboard.html" class="topbar-icon">
+            <span class="material-symbols-rounded">analytics</span>
+        </a>
+    </header>
+
+    <main class="shell">
+
+        <section class="glass form-card">
+            <h2>Nova ocorrência</h2>
+
+            <label>Data</label>
+            <input type="date" id="dataOcorrencia">
+
+            <label>Tipo</label>
+            <select id="tipoOcorrencia">
+                <option value="carro">Carro</option>
+                <option value="cliente">Cliente</option>
+                <option value="despachante">Despachante</option>
+                <option value="pagamento">Pagamento</option>
+                <option value="outros">Outros</option>
+            </select>
+
+            <label>Título curto</label>
+            <input type="text" id="tituloOcorrencia" placeholder="Ex: direção dura Kangoo">
+
+            <label>Relacionado à rota (opcional)</label>
+            <input type="text" id="rotaRelacionado" placeholder="Ex: D13">
+
+            <label>Descrição detalhada</label>
+            <textarea id="descricaoOcorrencia"></textarea>
+
+            <label>Foto (OBRIGATÓRIA se tiver dano ou risco)</label>
+            <input type="file" id="fotoOcorrencia" accept="image/*">
+
+            <button id="btnSalvarOcorrencia" class="btn-primary full">
+                Salvar ocorrência
+            </button>
+        </section>
+
+        <section class="glass list-header">
+            <h2>Ocorrências recentes</h2>
+            <button id="btnRelatorioOcorrencias" class="btn-secondary">PDF Ocorrências</button>
+        </section>
+
+        <section class="glass form-card">
+            <h2>Envio por WhatsApp</h2>
+            <label>Telefones (separe por vírgula)</label>
+            <input type="text" id="telefonesOcorrencia" placeholder="Ex: 11999999999, 21988888888">
+            <label>Selecionar ocorrência</label>
+            <select id="ocorrenciaSelecionada">
+                <option value="">Última ocorrência</option>
+            </select>
+            <div class="message-actions">
+                <button id="btnCopiarOcorrenciaWhatsapp" class="btn-secondary">Copiar última ocorrência</button>
+                <button id="btnEnviarOcorrenciaWhatsapp" class="btn-primary">Enviar última ocorrência</button>
+            </div>
+        </section>
+
+        <section id="listaOcorrencias" class="list-container">
+            <!-- cards gerados via JS -->
+        </section>
+
+    </main>
+
+    <nav class="bottom-nav glass">
+        <a href="index.html">
+            <span class="material-symbols-rounded">add_circle</span>
+        </a>
+        <a href="finalizar-rota.html">
+            <span class="material-symbols-rounded">check_circle</span>
+        </a>
+        <a href="mensagens.html">
+            <span class="material-symbols-rounded">chat</span>
+        </a>
+        <a href="pnr.html">
+            <span class="material-symbols-rounded">mail</span>
+        </a>
+        <a href="ocorrencias.html" class="active">
+            <span class="material-symbols-rounded">warning</span>
+        </a>
+        <a href="dashboard.html">
+            <span class="material-symbols-rounded">analytics</span>
+        </a>
+    </nav>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script type="module" src="script.js"></script>
+
+</body>
+
+</html>

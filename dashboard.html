@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/25/25694.png">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    <!-- Google Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded" rel="stylesheet" />
+
+</head>
+
+<body class="dashboard-body" data-page="dashboard">
+
+    <header class="dashboard-header">
+        <div class="dash-title">Dashboard</div>
+        <div class="dash-user-icon">
+            <span class="material-symbols-rounded">account_circle</span>
+        </div>
+    </header>
+
+    <main class="dashboard-container">
+
+        <section class="dash-hero">
+            <header class="dash-hero-header">
+                <div class="dash-welcome">
+                    <div class="dash-avatar">
+                        <span class="material-symbols-rounded">person</span>
+                    </div>
+                    <div>
+                        <p class="dash-welcome-title">Bem-vindo de volta!</p>
+                        <p class="dash-welcome-sub">Últimos 30 dias</p>
+                    </div>
+                </div>
+                <span class="material-symbols-rounded dash-chevron">chevron_right</span>
+            </header>
+
+            <div class="dash-balance">
+                <span class="dash-balance-label">Saldo do período</span>
+                <h2 id="dashValorTotal" class="dash-balance-value">R$ 0,00</h2>
+            </div>
+
+            <div class="dash-hero-chart">
+                <canvas id="pacotesChart"></canvas>
+            </div>
+
+            <div class="dash-hero-metrics">
+                <div class="dash-metric">
+                    <span class="dash-metric-label">Rotas finalizadas</span>
+                    <strong id="dashTotalRotas" class="dash-metric-value">0</strong>
+                </div>
+                <div class="dash-metric">
+                    <span class="dash-metric-label">Pacotes entregues</span>
+                    <strong id="dashTotalPacotes" class="dash-metric-value">0</strong>
+                </div>
+                <div class="dash-metric">
+                    <span class="dash-metric-label">Insucessos</span>
+                    <strong id="dashTotalInsucessos" class="dash-metric-value">0</strong>
+                </div>
+            </div>
+        </section>
+
+        <!-- RELATÓRIO DIÁRIO -->
+        <section class="dash-report-card">
+            <div class="dash-report-header">
+                <div>
+                    <span class="dash-card-title">Relatório diário</span>
+                    <h3 class="dash-report-title">Baixar PDF</h3>
+                </div>
+                <span class="material-symbols-rounded">download</span>
+            </div>
+            <div class="dash-report-actions">
+                <input type="date" id="dataRelatorio">
+                <button id="btnRelatorioDia" class="btn-primary">Baixar relatório do dia</button>
+            </div>
+        </section>
+
+        <section id="listaDashboard" class="list-container"></section>
+
+    </main>
+
+    <!-- NAV BAR -->
+    <nav class="bottom-nav glass">
+        <a href="index.html">
+            <span class="material-symbols-rounded">add_circle</span>
+        </a>
+        <a href="finalizar-rota.html">
+            <span class="material-symbols-rounded">check_circle</span>
+        </a>
+        <a href="mensagens.html">
+            <span class="material-symbols-rounded">chat</span>
+        </a>
+        <a href="pnr.html">
+            <span class="material-symbols-rounded">mail</span>
+        </a>
+        <a href="ocorrencias.html">
+            <span class="material-symbols-rounded">warning</span>
+        </a>
+        <a href="dashboard.html" class="active">
+            <span class="material-symbols-rounded">analytics</span>
+        </a>
+    </nav>
+
+    <script type="module" src="script.js"></script>
+
+</body>
+
+</html>

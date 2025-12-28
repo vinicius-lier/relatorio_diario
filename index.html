@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>V.Solutions - Diário de Rota</title>
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/25/25694.png">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded" rel="stylesheet" />
+</head>
+
+<body class="app-bg" data-page="rota-inicio">
+
+  <header class="topbar glass">
+    <span>V.Solutions • Diário Hawk</span>
+  </header>
+
+  <main class="shell">
+
+    <section class="glass form-card">
+      <h2>Abertura de rota</h2>
+
+      <form id="formRotaInicio">
+
+        <label for="dataEscala">Data da escala</label>
+        <input type="date" id="dataEscala" required>
+
+        <label for="horaEscala">Horário escalado</label>
+        <input type="time" id="horaEscala" required>
+
+        <label for="escala">Escala</label>
+        <select id="escala">
+          <option value="AM">AM</option>
+          <option value="PM">PM</option>
+        </select>
+
+        <label for="rota">Rota</label>
+        <input type="text" id="rota" placeholder="ex: D13" required>
+
+        <label for="romaneio">Romaneio</label>
+        <input type="text" id="romaneio" placeholder="nº do romaneio" required>
+
+        <label for="doca">Doca</label>
+        <input type="text" id="doca" placeholder="ex: 41">
+
+        <h3>Produção inicial</h3>
+
+        <label for="pacotesApp">Pacotes (app)</label>
+        <input type="number" id="pacotesApp" min="0">
+
+        <label for="pacotesReal">Pacotes conferidos</label>
+        <input type="number" id="pacotesReal" min="0">
+
+        <label for="fotoEscala">Foto comprovando escala / quadro</label>
+        <input type="file" id="fotoEscala" accept="image/*" capture="environment">
+
+        <button id="btnAbrirRota" class="btn-primary full" type="button">
+          Abrir rota
+        </button>
+
+      </form>
+    </section>
+
+  </main>
+
+  <nav class="bottom-nav glass">
+    <a href="index.html" class="active">
+      <span class="material-symbols-rounded">add_circle</span>
+    </a>
+    <a href="finalizar-rota.html">
+      <span class="material-symbols-rounded">check_circle</span>
+    </a>
+    <a href="mensagens.html">
+      <span class="material-symbols-rounded">chat</span>
+    </a>
+    <a href="pnr.html">
+      <span class="material-symbols-rounded">mail</span>
+    </a>
+    <a href="ocorrencias.html">
+      <span class="material-symbols-rounded">warning</span>
+    </a>
+    <a href="dashboard.html">
+      <span class="material-symbols-rounded">analytics</span>
+    </a>
+  </nav>
+
+  <script type="module" src="script.js"></script>
+</body>
+
+</html>

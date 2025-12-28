@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mensagens</title>
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/25/25694.png">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded" rel="stylesheet" />
+</head>
+
+<body class="app-bg" data-page="mensagens">
+
+    <header class="topbar glass">
+        <span>Mensagens prontas</span>
+        <a href="dashboard.html" class="topbar-icon">
+            <span class="material-symbols-rounded">analytics</span>
+        </a>
+    </header>
+
+    <main class="messages-shell">
+        <section class="message-card">
+            <h2 class="message-title">Dados PNR</h2>
+            <div class="message-actions">
+                <input type="text" id="pnrNome" placeholder="Nome da pessoa">
+                <input type="text" id="pnrDocumento" placeholder="Documento/ID">
+                <input type="date" id="pnrDataSolucao">
+            </div>
+        </section>
+
+        <section class="message-card" data-template="📦 ROTA FINALIZADA&#10;Romaneio: {{romaneio}}&#10;Pacotes entregues: {{pacotes_real}}&#10;Relatório do dia disponível.">
+            <h2 class="message-title">Rota finalizada</h2>
+            <textarea class="message-text" readonly></textarea>
+            <div class="message-actions">
+                <button class="btn-secondary btn-copy">Copiar</button>
+                <div class="whatsapp-row">
+                    <input type="tel" class="whatsapp-number" placeholder="DDD + número">
+                    <button class="btn-primary btn-whatsapp">Abrir WhatsApp</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="message-card" data-template="✅ ENTREGAS CONCLUÍDAS&#10;Romaneio: {{romaneio}}&#10;Pacotes entregues: {{pacotes_real}}&#10;Qualquer dúvida estou à disposição.">
+            <h2 class="message-title">Confirmação de entrega</h2>
+            <textarea class="message-text" readonly></textarea>
+            <div class="message-actions">
+                <button class="btn-secondary btn-copy">Copiar</button>
+                <div class="whatsapp-row">
+                    <input type="tel" class="whatsapp-number" placeholder="DDD + número">
+                    <button class="btn-primary btn-whatsapp">Abrir WhatsApp</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="message-card" data-template="📌 ATUALIZAÇÃO DE ROTA&#10;Romaneio: {{romaneio}}&#10;Pacotes entregues: {{pacotes_real}}&#10;Ocorrências: {{ordens}}">
+            <h2 class="message-title">Atualização de rota</h2>
+            <textarea class="message-text" readonly></textarea>
+            <div class="message-actions">
+                <button class="btn-secondary btn-copy">Copiar</button>
+                <div class="whatsapp-row">
+                    <input type="tel" class="whatsapp-number" placeholder="DDD + número">
+                    <button class="btn-primary btn-whatsapp">Abrir WhatsApp</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="message-card" data-template="📦 RELATÓRIO DO DIA&#10;Romaneio: {{romaneio}}&#10;Pacotes entregues: {{pacotes_real}}&#10;Relatório do dia disponível para consulta.">
+            <h2 class="message-title">Relatório diário</h2>
+            <textarea class="message-text" readonly></textarea>
+            <div class="message-actions">
+                <button class="btn-secondary btn-copy">Copiar</button>
+                <div class="whatsapp-row">
+                    <input type="tel" class="whatsapp-number" placeholder="DDD + número">
+                    <button class="btn-primary btn-whatsapp">Abrir WhatsApp</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="message-card" data-template="✅ PNR RESOLVIDA&#10;Pessoa: {{pessoa}}&#10;Documento: {{documento}}&#10;Data da solução: {{data_solucao}}&#10;Caso encerrado com sucesso.">
+            <h2 class="message-title">PNR resolvida</h2>
+            <textarea class="message-text" readonly></textarea>
+            <div class="message-actions">
+                <button class="btn-secondary btn-copy">Copiar</button>
+                <div class="whatsapp-row">
+                    <input type="tel" class="whatsapp-number" placeholder="DDD + número">
+                    <button class="btn-primary btn-whatsapp">Abrir WhatsApp</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <nav class="bottom-nav glass">
+        <a href="index.html">
+            <span class="material-symbols-rounded">add_circle</span>
+        </a>
+        <a href="finalizar-rota.html">
+            <span class="material-symbols-rounded">check_circle</span>
+        </a>
+        <a href="mensagens.html" class="active">
+            <span class="material-symbols-rounded">chat</span>
+        </a>
+        <a href="pnr.html">
+            <span class="material-symbols-rounded">mail</span>
+        </a>
+        <a href="ocorrencias.html">
+            <span class="material-symbols-rounded">warning</span>
+        </a>
+        <a href="dashboard.html">
+            <span class="material-symbols-rounded">analytics</span>
+        </a>
+    </nav>
+
+    <script type="module" src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PNR</title>
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/25/25694.png">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded" rel="stylesheet" />
+</head>
+
+<body class="app-bg" data-page="pnr">
+
+    <header class="topbar glass">
+        <span>PNR</span>
+        <a href="dashboard.html" class="topbar-icon">
+            <span class="material-symbols-rounded">analytics</span>
+        </a>
+    </header>
+
+    <main class="shell">
+
+        <section class="glass form-card">
+            <h2>Novo PNR</h2>
+
+            <label>Data do aviso</label>
+            <input type="date" id="dataAviso">
+
+            <label>ID do pacote</label>
+            <input type="text" id="idPacotePNR">
+
+            <label>Romaneio (se souber)</label>
+            <input type="text" id="romaneioPNR">
+
+            <label>Rota (se souber)</label>
+            <input type="text" id="rotaPNR">
+
+            <label>Prazo para solução</label>
+            <input type="date" id="prazoSolucao">
+
+            <label>Status</label>
+            <select id="statusPNR">
+                <option value="em_andamento">Em andamento</option>
+                <option value="resolvido">Resolvido</option>
+                <option value="nao_resolvido">Não resolvido</option>
+            </select>
+
+            <label>Descrição</label>
+            <textarea id="descricaoPNR" placeholder="Resumo do problema"></textarea>
+
+            <label>Foto / print de comprovação (quando resolvido)</label>
+            <input type="file" id="fotoPNR" accept="image/*">
+
+            <button id="btnSalvarPNR" class="btn-primary full">
+                Salvar PNR
+            </button>
+        </section>
+
+        <section class="glass list-header">
+            <h2>PNR recentes</h2>
+            <button id="btnRelatorioPNR" class="btn-secondary">PDF PNR</button>
+        </section>
+
+        <section id="listaPNR" class="list-container">
+            <!-- cards de PNR -->
+        </section>
+
+    </main>
+
+    <nav class="bottom-nav glass">
+        <a href="index.html">
+            <span class="material-symbols-rounded">add_circle</span>
+        </a>
+        <a href="finalizar-rota.html">
+            <span class="material-symbols-rounded">check_circle</span>
+        </a>
+        <a href="mensagens.html">
+            <span class="material-symbols-rounded">chat</span>
+        </a>
+        <a href="pnr.html" class="active">
+            <span class="material-symbols-rounded">mail</span>
+        </a>
+        <a href="ocorrencias.html">
+            <span class="material-symbols-rounded">warning</span>
+        </a>
+        <a href="dashboard.html">
+            <span class="material-symbols-rounded">analytics</span>
+        </a>
+    </nav>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
